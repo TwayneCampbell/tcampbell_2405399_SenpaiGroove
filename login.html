@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login — SenpaiGroove</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container auth">
+    <h2>Login</h2>
+    <form id="login-form" novalidate>
+      <label>
+        Username
+        <input id="login-username" required>
+      </label>
+      <label>
+        Password
+        <input id="login-password" type="password" required>
+      </label>
+      <button id="login-btn" class="btn" type="button">Login</button>
+      <p id="login-feedback" role="status"></p>
+      <p>Don't have an account? <a href="register.html">Register</a></p>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

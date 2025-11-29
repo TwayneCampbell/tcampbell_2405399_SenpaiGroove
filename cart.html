@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cart — SenpaiGroove</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">SenpaiGroove</h1>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="checkout.html">Checkout</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Your Cart</h2>
+    <section id="cart-area">
+      <table class="cart-table" aria-describedby="cart-summary">
+        <thead>
+          <tr><th>Item</th><th>Price</th><th>Quantity</th><th>Subtotal</th><th></th></tr>
+        </thead>
+        <tbody id="cart-items">
+          <!-- JS inserts rows -->
+        </tbody>
+      </table>
+
+      <div class="cart-summary" id="cart-summary">
+        <p>Subtotal: $<span id="subtotal">0.00</span></p>
+        <p>Discount: $<span id="discount">0.00</span></p>
+        <p>Tax (7.5%): $<span id="tax">0.00</span></p>
+        <p class="total">Total: $<span id="total">0.00</span></p>
+
+        <button id="clear-cart" class="btn">Clear All</button>
+        <a class="btn" id="checkout-btn" href="checkout.html">Check Out</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>&copy; SenpaiGroove</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

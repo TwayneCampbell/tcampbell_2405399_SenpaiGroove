@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Products — SenpaiGroove</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- Product Details Modal -->
+<div id="product-modal" class="modal">
+  <div class="modal-content">
+    <span id="modal-close" class="modal-close">&times;</span>
+    <img id="modal-img" src="" alt="">
+    <h2 id="modal-title"></h2>
+    <p id="modal-anime"></p>
+    <p id="modal-desc"></p>
+    <h3 id="modal-price"></h3>
+    <button id="modal-add-btn" class="btn">Add to Cart</button>
+  </div>
+</div>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">SenpaiGroove</h1>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="cart.html" id="cart-link-2">Cart (<span id="cart-count-2">0</span>)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Shop — Vinyls, CDs & Collectibles</h2>
+
+    <div class="filters">
+      <label>
+        Search:
+        <input id="search" type="search" placeholder="Search title, artist or anime">
+      </label>
+      <label>
+        Type:
+        <select id="type-filter">
+          <option value="all">All</option>
+          <option value="vinyl">Vinyl</option>
+          <option value="cd">CD</option>
+          <option value="collectible">Collectible</option>
+        </select>
+      </label>
+    </div>
+
+    <section id="products-grid" class="products-grid" aria-live="polite">
+      <!-- JS populates product cards here -->
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>&copy; <span id="year2"></span> SenpaiGroove</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

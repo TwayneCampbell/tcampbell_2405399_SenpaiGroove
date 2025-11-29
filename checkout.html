@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Checkout — SenpaiGroove</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">SenpaiGroove</h1>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="cart.html">Cart</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Checkout</h2>
+
+    <section class="checkout-summary">
+      <div id="checkout-items">
+        <!-- JS shows brief cart summary -->
+      </div>
+
+      <form id="checkout-form" novalidate>
+        <h3>Shipping Details</h3>
+        <label>
+          Full name
+          <input id="ship-name" name="shipName" required>
+        </label>
+        <label>
+          Address
+          <input id="ship-address" name="shipAddress" required>
+        </label>
+        <label>
+          Email
+          <input id="ship-email" name="shipEmail" type="email" required>
+        </label>
+
+        <div class="checkout-actions">
+          <button type="button" id="confirm-btn" class="btn">Confirm</button>
+          <button type="button" id="cancel-btn" class="btn alt">Cancel</button>
+        </div>
+        <p id="checkout-feedback" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>&copy; SenpaiGroove</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

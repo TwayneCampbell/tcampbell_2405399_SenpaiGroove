@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SenpaiGroove — Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">SenpaiGroove</h1>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="cart.html" id="cart-link">Cart (<span id="cart-count">0</span>)</a>
+        <a href="login.html">Login</a>
+      </nav>
+      <button id="mobile-menu-btn" class="mobile-menu-btn" aria-controls="main-menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Premium Anime Vinyls, CDs & Collectibles</h2>
+      <p>Exclusive pressings and rare editions for true anime music lovers.</p>
+      <a class="btn" href="products.html">Browse Collection</a>
+    </section>
+
+    <!-- FEATURED SHOWCASE -->
+    <section class="featured">
+      <h2 class="section-title">Featured Vinyl Releases</h2>
+
+      <div class="featured-grid" id="featured-grid">
+
+        <!-- Bleach Vinyl -->
+        <div class="featured-item">
+          <img src="Assets/Bleach All OST.png" alt="Bleach OST Vinyl">
+          <p class="item-title">Bleach — Original Soundtrack</p>
+        </div>
+
+        <!-- JoJo Vinyl -->
+        <div class="featured-item">
+          <img src="Assets/JOJO PART 5 ALL OST.webp" alt="JoJo Part 5 OST Vinyl">
+          <p class="item-title">JoJo Part 5 — O.S.T Overture</p>
+        </div>
+
+        <!-- Naruto Vinyl -->
+        <div class="featured-item">
+          <img src="Assets/Naruto All OST.webp" alt="Naruto OST Vinyl">
+          <p class="item-title">Naruto — OST Vinyl</p>
+        </div>
+
+        <!-- Jujutsu Kaisen Vinyl -->
+        <div class="featured-item">
+          <img src="Assets/JJK OST.webp" alt="Jujutsu Kaisen OST Vinyl">
+          <p class="item-title">Jujutsu Kaisen — Deluxe OST (Vinyl)</p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="callout">
+      <h3>Why SenpaiGroove?</h3>
+      <p>We curate rare pressings, colored vinyl runs, and limited edition OST collectibles, shipped safely worldwide.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>&copy; <span id="year"></span> SenpaiGroove — Anime Soundtracks & Collectibles</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
